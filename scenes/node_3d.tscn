@@ -24,8 +24,6 @@ ambient_light_source = 3
 ambient_light_color = Color(0.27337447, 0.490281, 1, 1)
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_noarx"]
-vertices = PackedVector3Array(-49.5, 0.6, -49.5, -49.5, 0.6, 49.5, 49.5, 0.6, 49.5, 49.5, 0.6, -49.5)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
 
 [sub_resource type="BoxMesh" id="BoxMesh_4xowi"]
 

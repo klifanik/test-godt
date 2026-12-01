@@ -47,7 +47,7 @@ func _on_body_entered(body: Node3D) -> void:
 			get_node("/root/main/CanvasLayer/MobileControls/use").visible = true
 		else:
 			get_node("/root/main/CanvasLayer/PressToBuy").text = tr("KEY_GETAPACK_PC")
-		get_node("/root/main/CanvasLayer/PressToBuy").visible = true
+			get_node("/root/main/CanvasLayer/PressToBuy").visible = true
 
 func _on_body_exited(body: Node3D) -> void:
 	if body.is_in_group("player"):
